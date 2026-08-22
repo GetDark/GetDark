@@ -2,7 +2,6 @@
 <p align="center">Сайты, интернет-магазины и CRM под ключ — от идеи до рабочей ссылки на вашем домене.<br>Backend, frontend, деплой, поддержка. Один закрываю весь цикл.</p>
 
 <p align="center">
-  <a href="https://agent.swiftstream.ru"><img src="https://img.shields.io/badge/Портфолио-agent.swiftstream.ru-0b0b0b?style=for-the-badge"></a>
   <a href="https://t.me/Avelss"><img src="https://img.shields.io/badge/Telegram-@Avelss-2AABEE?style=for-the-badge&logo=telegram&logoColor=white"></a>
 </p>
 
