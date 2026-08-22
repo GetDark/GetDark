@@ -44,7 +44,6 @@
 ### 📬 Связаться
 
 - **Telegram:** [@Avelss](https://t.me/Avelss)
-- **Email:** danilswiftstream@outlook.com
-- **Портфолио:** [agent.swiftstream.ru](https://agent.swiftstream.ru)
+
 
 <p align="center"><i>Опишите задачу в двух предложениях — за день пришлю смету и срок.</i></p>
